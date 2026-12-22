@@ -32,6 +32,7 @@
   <div class="paneles">
     <a href="#perfumes" style="background-image:url(img/p-khamrah.webp)"><span>Perfumes</span></a>
     <a href="#monito" style="background-image:url(img/monito.webp);background-position:50% 40%"><span>Monito</span></a>
+    <a href="#robot" style="background-image:url(img/robot-lupa.webp);background-position:36% 42%"><span>Robot jardinero</span></a>
     <a href="#casa" style="background-image:url(img/terraza.webp);background-position:62% 50%"><span>Casa moderna</span></a>
     <a href="#solsticio" style="background-image:url(img/solsticio.webp);background-position:16% 50%"><span>Solsticio VR</span></a>
     <a href="#puente" style="background-image:url(img/puente.webp);background-position:62% 50%"><span>Puente</span></a>
@@ -76,6 +77,31 @@
   </div>
 </section>
 
+<section class="cobre" id="robot">
+  <div class="dos">
+    <div>
+      <h2>Un robot jardinero que explica por qué se marchita una planta</h2>
+      <p>Corto animado de 29 segundos. El robot encuentra una planta caída, la revisa con su lupa y la cámara entra al tallo: sin agua, las células pierden presión y dejan de sostenerlo. Después la riega y vuelve a levantarse.</p>
+      <p>Modelado, animado y renderizado en Blender: 700 cuadros en Cycles, con algunas texturas de biblioteca.</p>
+      <div class="par"><figure><img src="img/planta-antes.webp" alt="Planta marchita en su maceta" width="1000" height="1778" loading="lazy"><figcaption>Sin agua</figcaption></figure><figure><img src="img/planta-despues.webp" alt="La misma planta erguida después del riego" width="1000" height="1778" loading="lazy"><figcaption>Después del riego</figcaption></figure></div>
+    </div>
+    <video class="alto grande" controls muted playsinline preload="none" poster="img/robot-lupa.webp" src="video/robot.mp4" aria-label="Corto del robot jardinero"></video>
+  </div>
+  <div class="par detalle"><img src="img/robot-ojo.webp" alt="Detalle del ojo del robot, con aro de latón" width="1000" height="563" loading="lazy"><img src="img/robot-mano.webp" alt="Detalle de la mano articulada del robot" width="1000" height="563" loading="lazy"></div>
+</section>
+
+<section class="sol" id="sol-rojo">
+  <div class="dos">
+    <div>
+      <h2>Sol Rojo, mi serie anime en desarrollo</h2>
+      <p>El Sol se hincha, el cielo se vuelve rojo y afuera hace casi cien grados. Haruto resiste encerrado en un sótano, hasta que alguien toca la puerta.</p>
+      <p>Escribo la historia y armo escenarios, luz y animación en Blender. Los personajes parten de VRoid Studio. El primer capítulo, de dos minutos, está en producción.</p>
+      <img src="img/sol-sotano.webp" alt="Sótano con ropa tendida y luz roja detrás de la puerta" width="1500" height="1000" loading="lazy">
+    </div>
+    <div class="par"><img src="img/sol-haruto.webp" alt="Haruto en primer plano, con luz roja a su espalda" width="1000" height="1778" loading="lazy"><img src="img/sol-puerta.webp" alt="Haruto junto a la puerta del sótano, con luz roja entre las tablas" width="1000" height="1778" loading="lazy"></div>
+  </div>
+</section>
+
 <section class="fogata" id="casa">
   <img class="fondo" src="img/terraza.webp" alt="Terraza de noche con sillones y una fogata al centro de la mesa" width="1500" height="1050" loading="lazy">
   <div class="dos">
@@ -101,13 +127,19 @@
 </section>
 
 <section class="cielo" id="nexoxr">
-  <div class="dos inversa ancha">
+  <div class="dos">
     <div>
-      <h2>NexoXR, la base para usar las manos</h2>
-      <p>Mi SDK de Unity para crear realidad virtual sin controles: reconocimiento de manos, agarre, menús junto a la palma y ventanas en el espacio. NexusLab lo utiliza.</p>
+      <h2>NexoXR convierte tus manos en el control</h2>
+      <p>Mi SDK de Unity para crear realidad virtual con un celular. La cámara ubica 21 puntos de la mano y NexoXR los lleva a una mano virtual que toma objetos, abre menús y toca ventanas.</p>
+      <p>NexusLab funciona con él.</p>
       <a class="boton" href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion">Ver qué incluye</a>
     </div>
-    <img src="img/nexoxr.webp" alt="Mano virtual frente a una ventana flotante" width="960" height="540" loading="lazy">
+    <div class="comparar">
+      <img class="abajo" src="img/mano-final.webp" alt="Render de la mano virtual de NexoXR con la palma abierta" width="1000" height="1250" loading="lazy">
+      <img class="arriba" src="img/mano-puntos.webp" alt="La misma mano con los 21 puntos de seguimiento unidos por líneas" width="1000" height="1250" loading="lazy">
+      <b class="izq">21 puntos</b><b class="der">Mano virtual</b><i></i>
+      <input type="range" min="0" max="100" value="46" step="0.5" aria-label="Deslizar entre los puntos de seguimiento y la mano virtual">
+    </div>
   </div>
 </section>
 
