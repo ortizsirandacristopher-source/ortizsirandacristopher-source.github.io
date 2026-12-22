@@ -20,10 +20,16 @@ a:hover{text-decoration-thickness:2px}
 .nombre h1+p{margin-top:26px;font-size:clamp(18px,1.5vw,22px);line-height:1.45;color:#f5c78f;max-width:32ch}
 nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:-4px}
 nav a{text-decoration:none;padding:10px 4px;font-weight:500;font-size:16px}nav a:hover{color:#f5c78f}
-.paneles{display:flex}
-.paneles a{flex:1;background:#333 50% 45%/cover;display:flex;align-items:flex-end;text-decoration:none;transition:flex-grow .5s cubic-bezier(.2,.7,.2,1);position:relative;overflow:hidden}
+.paneles{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}.fila{display:flex;min-width:0}
+.paneles a{flex:1;min-width:0;background:#333 50% 45%/cover;display:flex;align-items:flex-end;text-decoration:none;transition:flex-grow .5s cubic-bezier(.2,.7,.2,1);position:relative;overflow:hidden}
 .paneles a:hover,.paneles a:focus-visible{flex-grow:2.6}
 .paneles a:focus-visible{outline-offset:-5px}
+.paneles .principal{align-items:flex-start;gap:16px;padding:22px;background-position:50% 51%}
+.paneles .principal:before{content:"";position:absolute;inset:0 0 45%;background:linear-gradient(rgba(12,22,38,.82),transparent)}
+.principal img{flex:none;width:68px;height:68px;border-radius:16px;position:relative}
+.paneles .principal span{position:relative;width:auto;max-width:430px;padding:0;background:none;font-weight:400;font-size:16px;line-height:1.4}
+.principal b{display:block;font-size:clamp(26px,2.4vw,36px);line-height:1.05;margin-bottom:6px}
+.icono{width:84px;border-radius:19px;margin-bottom:22px}
 .paneles span{width:100%;padding:70px 14px 16px;font-weight:600;font-size:16px;line-height:1.2;background:linear-gradient(transparent,rgba(0,0,0,.72))}
 
 section,footer{padding:clamp(56px,8vw,120px) max(5vw,20px,calc(50vw - 640px));position:relative;scroll-margin-top:0}
@@ -91,7 +97,7 @@ dialog button{position:absolute;min-width:50px;min-height:50px;border:0;border-r
 
 @media(max-width:820px){
 .portada{display:flex;flex-direction:column;min-height:0}nav{flex-wrap:nowrap;justify-content:space-between;gap:0;max-width:440px;margin-left:-2px}nav a{font-size:clamp(13.5px,3.8vw,16px);padding-inline:2px;white-space:nowrap}.nombre{gap:34px;padding-bottom:30px}.nombre>.nota{margin-top:-14px}
-.paneles{height:min(62svh,460px)}.paneles a:nth-child(n+4){display:none}.paneles span{font-size:15px;padding-inline:10px}
+.paneles{grid-template-rows:330px 270px}.paneles .principal{padding:18px 16px;gap:13px;background-position:42% 60%}.principal img{width:56px;height:56px;border-radius:13px}.paneles .principal span{font-size:15px;padding:0}.fila a:nth-child(n+4){display:none}.paneles span{font-size:15px;padding-inline:10px}
 .dos{grid-template-columns:minmax(0,1fr)}.inversa>:first-child{order:0}
 .tres,.mitades{grid-template-columns:minmax(0,1fr);gap:28px}
 #cual{overflow-x:auto;white-space:nowrap;margin-right:calc(-1*max(5vw,20px));padding:0 20px 8px 3px;margin-left:-3px;scrollbar-width:none}
