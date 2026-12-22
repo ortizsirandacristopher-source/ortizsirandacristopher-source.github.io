@@ -19,6 +19,7 @@ a:hover{text-decoration-thickness:2px}
 .nombre{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:26px clamp(20px,4vw,64px) 32px}
 .nombre h1+p{margin-top:26px;font-size:clamp(18px,1.5vw,22px);line-height:1.45;color:#f5c78f;max-width:32ch}
 nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:-4px}
+nav abbr{text-decoration:none}
 nav a{text-decoration:none;padding:10px 4px;font-weight:500;font-size:16px}nav a:hover{color:#f5c78f}
 .paneles{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}.fila{display:flex;min-width:0}
 .paneles a{flex:1;min-width:0;background:#333 50% 45%/cover;display:flex;align-items:flex-end;text-decoration:none;transition:flex-grow .5s cubic-bezier(.2,.7,.2,1);position:relative;overflow:hidden}
@@ -39,6 +40,7 @@ section h2+p{margin-top:24px}section p+p{margin-top:14px}
 .cafe{background:#4a2110;--ac:#f3c79c}.uva{background:#4b2a45;--ac:#f7c9a0}.fogata{background:#241108;--ac:#ffb648}
 .cobre{background:#17474a;--ac:#f2ab74}.sol{background:#1d1118;--ac:#ff7a5c}
 .azul{background:#0f3557;--ac:#ffd76b}.cielo{background:#d3e5f9;color:#101a2c;--ac:#1f5480}.rosa{background:#f0a99b;color:#3b1f33;--ac:#5f2740}
+.prisma{background:#12264a;--ac:#a9c8ff}.prisma .icono{border-radius:50%}
 .rojo{background:#6e1a17;--ac:#f3c3b6}footer{background:#1d2b2a;--ac:#f5c78f}
 
 .comparar{position:relative;--x:46%;overflow:hidden;aspect-ratio:4/5;width:100%;max-width:560px;justify-self:center;touch-action:pan-y;background:#222}

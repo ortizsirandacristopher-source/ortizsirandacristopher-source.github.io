@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prisma, proyecto de Cristopher Ortiz</title>
+<meta name="description" content="Reproductor de música para Android con ecualizador paramétrico y motor de sonido propio.">
+<meta name="theme-color" content="#12264a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Prisma">
+<meta property="og:description" content="Reproductor de música para Android con ecualizador paramétrico y motor de sonido propio.">
+<meta property="og:url" content="https://ortizsirandacristopher-source.github.io/prisma/">
+<meta property="og:image" content="https://ortizsirandacristopher-source.github.io/prisma/ecualizador.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b2a'/%3E%3Ctext x='16' y='22.500' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f5c78f'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../fuentes/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="../proyecto.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido">
+<section class="inicio" style="background:#12264a;--ac:#a9c8ff">
+  <nav class="barra" aria-label="Portafolio"><a href="../#prisma">← Cristopher Ortiz</a><a href="../#contacto">Contacto</a></nav>
+  <div class="dos"><div><img class="icono" src="../img/prisma-icono.webp" alt="Icono de Prisma, un botón de reproducir hecho de vidrio" width="256" height="256"><h1>Prisma</h1><p>Un reproductor de música que se pinta con cada portada y te deja moldear el sonido.</p>
+  <dl class="datos"><dt>Qué es</dt><dd>App nativa para Android</dd><dt>Hecha con</dt><dd>Kotlin, Jetpack Compose y C++</dd><dt>Reproduce</dt><dd>Los archivos guardados en el celular</dd><dt>Estado</dt><dd>En uso diario y en desarrollo</dd></dl></div>
+  <img class="movil foto" src="ecualizador.webp" alt="Ecualizador de Prisma con ocho puntos sobre una curva y el espectro de la canción detrás" width="960" height="2079"></div>
+</section>
+
+<section class="relato tono moviles" id="historia" style="--ac:#fff;background:#16305a">
+  <div class="pasos">
+    <article data-tono="#16305a"><img src="b-superestrella.webp" alt="Biblioteca de Prisma en tonos azules" width="800" height="1733" loading="lazy"><h2>La portada pinta la app</h2><p>Prisma toma los colores de la carátula que suena y los lleva al fondo, los botones y las letras.</p></article>
+    <article data-tono="#4a3514"><img src="b-enni.webp" alt="Biblioteca de Prisma en tonos dorados" width="800" height="1733" loading="lazy"><h2>Ordénala como quieras</h2><p>Por nombre, artista, fecha, más reproducidas o recientes. Si repites el criterio, la lista se invierte.</p></article>
+    <article data-tono="#2b2b2e"><img src="b-rayo.webp" alt="Biblioteca de Prisma en gris" width="800" height="1733" loading="lazy"><h2>Una portada gris deja la app en gris</h2><p>El color sale de la imagen. Si no lo tiene, la app se queda sobria.</p></article>
+    <article data-tono="#5c2a1c"><img src="b-karma.webp" alt="Biblioteca de Prisma en tonos rojizos" width="800" height="1733" loading="lazy"><h2>El texto siempre se lee</h2><p>El tono de las letras se ajusta hasta tener contraste suficiente sobre la parte más clara del fondo.</p></article>
+    <article data-tono="#1b3644"><img src="b-paranoia.webp" alt="Biblioteca de Prisma en azul verdoso" width="800" height="1733" loading="lazy"><h2>El panel es de vidrio</h2><p>La lista se desenfoca al pasar por debajo. El efecto es un shader propio, y se puede apagar.</p></article>
+  </div>
+  <div class="escena" aria-hidden="true">
+    <img class="ver" src="b-superestrella.webp" alt="" width="800" height="1733">
+    <img src="b-enni.webp" alt="" width="800" height="1733">
+    <img src="b-rayo.webp" alt="" width="800" height="1733">
+    <img src="b-karma.webp" alt="" width="800" height="1733">
+    <img src="b-paranoia.webp" alt="" width="800" height="1733">
+  </div>
+</section>
+
+<section class="ecu" style="background:#0d1730;--ac:#a9c8ff">
+  <div class="cab"><div><h2>Mueve la curva</h2><p>Arrastra un punto hacia arriba para subir esa parte del sonido, o hacia abajo para bajarla. A la izquierda están los graves; a la derecha, los agudos.</p></div>
+  <p class="botones"><button type="button" data-eq="mio" aria-pressed="true">Mi sonido</button><button type="button" data-eq="plano" aria-pressed="false">Plano</button></p></div>
+  <div class="curva" role="group" aria-label="Curva del ecualizador"></div>
+  <p class="lectura" aria-live="polite">Esta curva empieza con el ajuste que uso a diario.</p>
+  <p class="aviso">Es una muestra visual, sin sonido. En la app el ecualizador admite hasta 32 bandas y dibuja el espectro de la canción mientras suena.</p>
+</section>
+
+<section style="background:#3f1d0f;--ac:#ffbf9f">
+  <h2>Seis efectos, en el orden que quieras</h2>
+  <p>Cada efecto recibe el sonido que deja el anterior, así que el orden cambia el resultado. Al final siempre hay un limitador que cuida los picos.</p>
+  <div class="tresmov"><figure><img src="cadena.webp" alt="Pantalla Cadena, con seis efectos y flechas para cambiar su orden" width="800" height="1733" loading="lazy"><figcaption><b>Cadena</b>Las flechas suben o bajan cada efecto.</figcaption></figure><figure><img src="multibanda.webp" alt="Pantalla del compresor multibanda" width="800" height="1733" loading="lazy"><figcaption><b>Multibanda</b>Controla graves, medios y agudos por separado.</figcaption></figure><figure><img src="estereo.webp" alt="Pantalla Estéreo con el ancho de cuatro bandas" width="800" height="1733" loading="lazy"><figcaption><b>Estéreo</b>Abre los agudos y deja los graves al centro.</figcaption></figure></div>
+  <div class="lista"><p><b>Compresor</b>Acerca lo que suena fuerte y lo que suena bajito.</p><p><b>Convolver</b>Le da a la canción el eco de una sala, a partir de un archivo WAV.</p><p><b>Crossfeed</b>Mezcla un poco de cada lado en el otro, como al escuchar en bocinas.</p><p><b>Presets</b>Guardan todos los ajustes con un nombre.</p></div>
+</section>
+
+<section style="background:#22100a;--ac:#ffcfb4">
+  <h2>También en horizontal</h2><p>Al girar el celular, la biblioteca pasa a dos columnas y el reproductor cabe en una sola fila.</p>
+  <img class="ancha-img movil" src="horizontal.webp" alt="Biblioteca de Prisma en horizontal, con dos columnas y el reproductor abajo" width="1800" height="831" loading="lazy">
+</section>
+
+<section style="background:#e8ecf5;color:#14203a;--ac:#24508f">
+  <div class="dos" style="align-items:start"><div><h2>Ligera a propósito</h2><p>El sonido se procesa en un motor propio escrito en C++, con 92 pruebas automáticas entre el motor y la app.</p><p>La letra de cada canción avanza con la música cuando el archivo la trae sincronizada.</p></div>
+  <table style="margin:0"><tr><th>0.9 %</th><td>de un núcleo del procesador, sin efectos</td></tr><tr><th>3.2 %</th><td>con 32 bandas de ecualizador</td></tr><tr><th>9.3 %</th><td>con todos los efectos encendidos</td></tr></table></div>
+  <p class="aviso">Medido en un Poco F7 el 8 de diciembre de 2026.</p>
+</section>
+
+<section style="background:#12264a;--ac:#a9c8ff">
+  <h2>La diseñé para mi forma de escuchar música</h2>
+  <p>Por eso solo la he probado en mi celular, un Poco F7 con Android 17 y HyperOS 4. Todavía no está disponible para descargar.</p>
+  <p class="aviso">Las canciones y portadas de las capturas pertenecen a sus artistas y disqueras; aparecen solo para mostrar la app en uso. © 2026 Cristopher Alexander Ortiz Siranda.</p>
+</section>
+</main>
+
+<footer>
+  <div class="sigue"><p>Siguiente proyecto<a class="grande-enlace" href="../solsticio/">Solsticio VR →</a></p><p class="acciones"><a href="../">Todo el portafolio</a></p></div>
+</footer>
+<script src="../proyecto.js"></script>
+</body>
+</html>
