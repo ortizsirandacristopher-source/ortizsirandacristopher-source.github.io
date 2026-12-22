@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cristopher Ortiz, portafolio</title>
+<meta name="description" content="Arte 3D, realidad virtual e ingeniería. Portafolio de Cristopher Alexander Ortiz Siranda.">
+<meta name="theme-color" content="#1d2b2a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Cristopher Ortiz, portafolio">
+<meta property="og:description" content="Arte 3D, realidad virtual e ingeniería">
+<meta property="og:url" content="https://ortizsirandacristopher-source.github.io/">
+<meta property="og:image" content="https://ortizsirandacristopher-source.github.io/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b2a'/%3E%3Ctext x='16' y='22.500' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f5c78f'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fuentes/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#arte">Ir al contenido</a>
+
+<header class="portada" id="inicio">
+  <div class="nombre">
+    <nav aria-label="Secciones"><a href="#arte">Arte 3D</a><a href="#vr">Realidad virtual</a><a href="#ingenieria">Ingeniería</a><a href="#contacto">Contacto</a></nav>
+    <div>
+      <h1>Cristopher Alexander Ortiz Siranda</h1>
+      <p>Modelo productos, personajes y espacios en 3D, y desarrollo realidad virtual que funciona con un celular y las manos.</p>
+    </div>
+    <p class="nota">Estudio Fuentes Alternas de Energía en el CBTis 52.</p>
+  </div>
+  <div class="paneles">
+    <a href="#perfumes" style="background-image:url(img/p-khamrah.webp)"><span>Perfumes</span></a>
+    <a href="#monito" style="background-image:url(img/monito.webp);background-position:50% 40%"><span>Monito</span></a>
+    <a href="#casa" style="background-image:url(img/terraza.webp);background-position:62% 50%"><span>Casa moderna</span></a>
+    <a href="#solsticio" style="background-image:url(img/solsticio.webp);background-position:16% 50%"><span>Solsticio VR</span></a>
+    <a href="#puente" style="background-image:url(img/puente.webp);background-position:62% 50%"><span>Puente</span></a>
+  </div>
+</header>
+
+<main>
+<section class="cafe" id="arte">
+  <div class="dos" id="perfumes">
+    <div>
+      <h2>Nueve perfumes hechos desde cero</h2>
+      <p>Cada frasco y su caja parten de fotografías del producto. El vidrio refracta la luz, el líquido respeta la gravedad y cada escena nace del aroma.</p>
+      <p>Desliza sobre la imagen para ver cómo se construye.</p>
+      <fieldset class="botones" id="cual"><legend>Perfume</legend></fieldset>
+      <fieldset class="botones" id="etapa"><legend>Comparar con</legend></fieldset>
+    </div>
+    <div class="comparar" id="comp">
+      <img class="abajo" alt="Render final de Vintage Radio" src="img/vintage-radio-render.webp" width="1000" height="1250">
+      <img class="arriba" alt="Malla 3D de Vintage Radio" src="img/vintage-radio-malla.webp" width="1000" height="1250">
+      <b class="izq">Malla</b><b class="der">Render final</b><i></i>
+      <input type="range" min="0" max="100" value="46" step="0.5" aria-label="Deslizar entre la malla y el render">
+    </div>
+  </div>
+  <div class="tira" id="tira" role="group" aria-label="Los nueve perfumes" tabindex="0"></div>
+  <p class="nota">Render en Blender Cycles, 2048×2560 y 1024 samples. Las marcas pertenecen a sus dueños; es visualización de producto, sin afiliación con ellas.</p>
+</section>
+
+<section class="uva" id="monito">
+  <div class="dos inversa">
+    <div>
+      <h2>Un monito con 707 mil hebras de pelo</h2>
+      <p>Personaje para los videos de Sierax Perfumes. La primera versión simulaba terciopelo; la final tiene pelo de verdad, peinado por zonas y anclado a la piel para seguir cada gesto.</p>
+      <p>Será el protagonista de <a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Vintage-Radio">Vintage Radio</a>, un comercial animado de 25 segundos que está en render.</p>
+      <img src="img/gestos.webp" alt="Tres gestos del personaje" width="1400" height="416" loading="lazy">
+    </div>
+    <div class="comparar">
+      <img class="abajo" src="img/pelo-despues.webp" alt="Personaje con pelo real" width="840" height="1050" loading="lazy">
+      <img class="arriba" src="img/pelo-antes.webp" alt="Personaje con material de terciopelo" width="840" height="1050" loading="lazy">
+      <b class="izq">Terciopelo</b><b class="der">Pelo real</b><i></i>
+      <input type="range" min="0" max="100" value="46" step="0.5" aria-label="Deslizar entre terciopelo y pelo real">
+    </div>
+  </div>
+</section>
+
+<section class="fogata" id="casa">
+  <img class="fondo" src="img/terraza.webp" alt="Terraza de noche con sillones y una fogata al centro de la mesa" width="1500" height="1050" loading="lazy">
+  <div class="dos">
+    <div>
+      <h2>Casa moderna, de día y de noche</h2>
+      <p>Casa habitacional de dos plantas y 455 m², modelada en SketchUp e iluminada en D5 Render. Proyecto individual de segundo semestre.</p>
+      <div class="par"><img src="img/sala.webp" alt="Sala con luz cálida" width="1100" height="825" loading="lazy"><img src="img/comedor.webp" alt="Comedor" width="1100" height="737" loading="lazy"></div>
+      <a class="boton" href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna">Ver planos e interiores</a>
+    </div>
+    <video class="alto" controls muted playsinline preload="none" poster="img/poster-casa.webp" src="video/casa.mp4" aria-label="Time-lapse de la casa con sol, lluvia y noche"></video>
+  </div>
+</section>
+
+<section class="azul" id="vr">
+  <h2>NexusLab: un laboratorio que cabe en tu celular</h2>
+  <video controls muted playsinline preload="none" poster="img/poster-nexuslab.webp" src="video/nexuslab.mp4" aria-label="Práctica eléctrica en NexusLab: equipo de protección, cables y prueba del foco"></video>
+  <div class="tres">
+    <p><strong>Primer lugar</strong>XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local, noviembre de 2026.</p>
+    <p><strong>Sin controles</strong>La cámara del celular reconoce las manos. Solo hace falta un visor de cartón, y funciona sin internet.</p>
+    <p><strong>En equipo</strong>Prepara a estudiantes de bachillerato para el laboratorio real, con calificación automática para el docente.</p>
+  </div>
+  <a class="boton" href="https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion">Conocer NexusLab</a>
+</section>
+
+<section class="cielo" id="nexoxr">
+  <div class="dos inversa ancha">
+    <div>
+      <h2>NexoXR, la base para usar las manos</h2>
+      <p>Mi SDK de Unity para crear realidad virtual sin controles: reconocimiento de manos, agarre, menús junto a la palma y ventanas en el espacio. NexusLab lo utiliza.</p>
+      <a class="boton" href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion">Ver qué incluye</a>
+    </div>
+    <img src="img/nexoxr.webp" alt="Mano virtual frente a una ventana flotante" width="960" height="540" loading="lazy">
+  </div>
+</section>
+
+<section class="rosa" id="solsticio">
+  <img class="fondo" src="img/caballo.webp" alt="Paseo a caballo por un valle con árboles rosados al atardecer" width="1000" height="900" loading="lazy">
+  <div class="dos">
+    <div>
+      <h2>Solsticio VR, un atardecer para respirar</h2>
+      <p>Un valle donde el sol no termina de ocultarse. Puedes seguir la historia de Elián y Aurora, o solo pasear, sentarte en una banca y mirar el cielo.</p>
+      <p>Para Android y visor Cardboard. Se controla con las manos.</p>
+      <p class="acciones"><a class="boton" href="https://github.com/ortizsirandacristopher-source/solsticio-vr/releases">Descargar la demo</a><a href="https://github.com/ortizsirandacristopher-source/solsticio-vr">Requisitos e instalación</a></p>
+    </div>
+    <video class="alto" controls muted playsinline preload="none" poster="img/poster-solsticio.webp" src="video/solsticio.mp4" aria-label="Tráiler de Solsticio VR"></video>
+  </div>
+</section>
+
+<section class="rojo" id="ingenieria">
+  <h2>Del modelo 3D a la maqueta construida</h2>
+  <div class="obra">
+    <figure><img src="img/plaza-modelo.webp" alt="Modelo 3D de Plaza del Sol" width="1400" height="818" loading="lazy"><figcaption>El modelo</figcaption></figure>
+    <figure><img src="img/plaza-maqueta.webp" alt="Maqueta terminada de Plaza del Sol" width="1200" height="1600" loading="lazy"><figcaption>La maqueta</figcaption></figure>
+    <div><h3>Plaza del Sol</h3><p>Centro comercial a escala con un panel solar de 5 V y ocho LED que se encienden cuando un sensor detecta movimiento. Equipo de cinco, tercer semestre.</p><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Plaza-del-Sol">Ver el proyecto y su time-lapse</a></div>
+  </div>
+  <div class="mitades">
+    <article id="puente"><img src="img/puente.webp" alt="Render de un puente rojo entre la niebla" width="1275" height="892" loading="lazy"><h3>Puente vehicular</h3><p>Armadura Warren a 60°, con vistas acotadas y memoria. Equipo de tres.</p><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Puente-FAE">Ver planos y memoria</a></article>
+    <article><img src="img/calentador.webp" alt="Modelo acotado de un calentador solar de latas" width="896" height="752" loading="lazy"><h3>Calentador solar</h3><p>El agua circula sola, sin bomba. Prototipo a escala 1:2 con latas recicladas. Equipo de cinco.</p><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Calentador-Solar">Ver cómo funciona</a></article>
+  </div>
+</section>
+</main>
+
+<footer id="contacto">
+  <h2>¿Trabajamos en algo?</h2>
+  <a class="correo" href="mailto:ortizsirandacristophercontacto@gmail.com">ortizsirandacristophercontacto<wbr>@gmail.com</a>
+  <p class="acciones"><a href="https://github.com/ortizsirandacristopher-source">GitHub</a><a href="#inicio">Volver arriba</a></p>
+  <p class="nota">Trabajo con Blender, SketchUp, D5 Render, Unity, C# y Python.</p>
+</footer>
+
+<dialog id="visor" aria-label="Render ampliado"><img alt=""><p></p><button type="button" class="ant" aria-label="Anterior">←</button><button type="button" class="sig" aria-label="Siguiente">→</button><button type="button" class="cerrar">Cerrar</button></dialog>
+<script src="pagina.js"></script>
+</body>
+</html>
