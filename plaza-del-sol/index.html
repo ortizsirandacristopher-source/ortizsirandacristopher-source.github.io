@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plaza del Sol, proyecto de Cristopher Ortiz</title>
+<meta name="description" content="Centro comercial a escala, iluminado con energía solar.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Plaza del Sol">
+<meta property="og:description" content="Centro comercial a escala, iluminado con energía solar.">
+<meta property="og:url" content="https://ortizsirandacristopher-source.github.io/plaza-del-sol/">
+<meta property="og:image" content="https://ortizsirandacristopher-source.github.io/plaza-del-sol/modelo.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b2a'/%3E%3Ctext x='16' y='22.500' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f5c78f'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../fuentes/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="../proyecto.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido">
+<section class="claro inicio" style="--ac:#8a3a10">
+  <nav class="barra" aria-label="Portafolio"><a href="../#ingenieria">← Cristopher Ortiz</a><a href="../#contacto">Contacto</a></nav>
+  <h1>Plaza del Sol</h1>
+  <p>Un centro comercial a escala que se ilumina con energía solar.</p>
+  <img class="ancha-img" src="modelo.webp" alt="Modelo 3D completo de Plaza del Sol" width="1600" height="935">
+</section>
+
+<section class="rojo">
+  <h2>Un minuto dentro de SketchUp</h2>
+  <p>Fragmentos acelerados del modelado: calles, postes, paneles y edificios.</p>
+  <video style="margin-top:36px;aspect-ratio:16/9" controls muted playsinline preload="none" poster="entrada.webp" src="../video/plaza.mp4" aria-label="Time-lapse acelerado del modelado de Plaza del Sol"></video>
+</section>
+
+<section style="background:#1f1512;--ac:#ffd36b">
+  <h2>Las luces esperan a que alguien pase</h2>
+  <p>Un panel solar de 5 V alimenta ocho LED conectados en paralelo. Solo se encienden cuando el sensor detecta movimiento. Pruébalo:</p>
+  <div class="circuito"><button class="boton" type="button" style="margin:0">Pasar frente al sensor</button><div class="leds" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><output>Sin movimiento</output></div>
+  <table><tr><th>Panel solar</th><td>5 V</td></tr><tr><th>Sensor</th><td>Infrarrojo de movimiento, cubre 180°</td></tr><tr><th>Potencia</th><td>2 W</td></tr><tr><th>Origen</th><td>El panel y el sensor salieron de una lámpara solar desarmada</td></tr></table>
+</section>
+
+<section class="rojo">
+  <h2>De la pantalla al taller</h2>
+  <div class="galeria"><figure><img src="tiendas.webp" alt="Locales y plaza en el modelo 3D" width="1600" height="935" loading="lazy"><figcaption>El modelo</figcaption></figure><figure><img src="maqueta-frente.webp" alt="Locales de la maqueta vistos de frente" width="1600" height="1200" loading="lazy"><figcaption>La maqueta</figcaption></figure><figure class="todo"><img src="entrada.webp" alt="Entrada y estacionamiento en el modelo 3D" width="1600" height="935" loading="lazy"><figcaption>Entrada y estacionamiento</figcaption></figure></div>
+  <div class="dos" style="margin-top:clamp(40px,6vw,80px)"><img src="maqueta.webp" alt="Maqueta terminada sobre su base" width="1200" height="1600" loading="lazy"><div><h2>Construida entre cinco</h2><p>Proyecto de tercer semestre de Fuentes Alternas de Energía, CBTis 52, octubre de 2026.</p><p class="aviso">Los nombres de tiendas son solo ambientación y pertenecen a sus dueños.</p></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="sigue"><p>Siguiente proyecto<a class="grande-enlace" href="../puente/">Puente vehicular →</a></p><p class="acciones"><a href="../">Todo el portafolio</a><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Plaza-del-Sol">Archivos en GitHub</a></p></div>
+</footer>
+<script src="../proyecto.js"></script>
+</body>
+</html>

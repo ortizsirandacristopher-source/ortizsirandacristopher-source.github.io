@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robot jardinero, corto animado de Cristopher Ortiz</title>
+<meta name="description" content="Corto animado de 29 segundos que explica por qué se marchita una planta.">
+<meta name="theme-color" content="#17474a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Robot jardinero">
+<meta property="og:description" content="Corto animado que explica por qué se marchita una planta">
+<meta property="og:url" content="https://ortizsirandacristopher-source.github.io/robot-jardinero/">
+<meta property="og:image" content="https://ortizsirandacristopher-source.github.io/robot-jardinero/detalle-ojo.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b2a'/%3E%3Ctext x='16' y='22.500' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f5c78f'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../fuentes/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="../proyecto.css">
+</head>
+<body>
+<a class="saltar" href="#historia">Ir al contenido</a>
+<main>
+<section class="cobre inicio">
+  <nav class="barra" aria-label="Portafolio"><a href="../#robot">← Cristopher Ortiz</a><a href="../#contacto">Contacto</a></nav>
+  <div class="dos">
+    <div>
+      <h1>Robot jardinero</h1>
+      <p>Un corto animado que explica por qué se marchita una planta.</p>
+      <dl class="datos"><dt>Duración</dt><dd>29 segundos</dd><dt>Hecho con</dt><dd>Blender y Python</dd><dt>Autoría</dt><dd>Proyecto individual</dd></dl>
+    </div>
+    <video class="alto grande" controls muted playsinline preload="none" poster="lupa.webp" src="../video/robot.mp4" aria-label="Corto del robot jardinero, sin sonido"></video>
+  </div>
+</section>
+
+<section class="relato" id="historia" style="background:#0c2f2a;--ac:#f2ab74">
+  <div class="pasos">
+    <article><img src="planta-marchita.webp" alt="Planta marchita con las hojas caídas" width="900" height="1600" loading="lazy"><h2>Una planta caída</h2><p>En el invernadero, una maceta se quedó sin agua. Las hojas cuelgan y la tierra está seca.</p></article>
+    <article><img src="lupa.webp" alt="El robot observa la planta con una lupa" width="900" height="1600" loading="lazy"><h2>La revisa de cerca</h2><p>El robot saca su lupa. No busca plagas ni manchas: quiere saber qué pasa adentro.</p></article>
+    <article><img src="celulas.webp" alt="Células del tallo con poca agua junto a un indicador de presión" width="900" height="1600" loading="lazy"><h2>Entra al tallo</h2><p>Las células guardan agua, y esa presión mantiene firme al tallo. Cuando el agua falta, se encogen y el tallo se dobla.</p></article>
+    <article><img src="riego.webp" alt="El robot riega la maceta con su brazo de regadera" width="900" height="1600" loading="lazy"><h2>La riega</h2><p>Su brazo es una regadera. El agua baja por la tierra, entra por la raíz y sube por el xilema.</p></article>
+    <article><img src="planta-regada.webp" alt="La planta erguida y con las hojas abiertas" width="900" height="1600" loading="lazy"><h2>Vuelve a levantarse</h2><p>Las células se llenan otra vez, la presión regresa y la planta se endereza.</p></article>
+  </div>
+  <div class="escena" aria-hidden="true">
+    <img class="ver" src="planta-marchita.webp" alt="" width="900" height="1600">
+    <img src="lupa.webp" alt="" width="900" height="1600">
+    <img src="celulas.webp" alt="" width="900" height="1600">
+    <img src="riego.webp" alt="" width="900" height="1600">
+    <img src="planta-regada.webp" alt="" width="900" height="1600">
+  </div>
+</section>
+
+<section style="background:#e8c39c;color:#33190c;--ac:#7a3413">
+  <h2>Un robot viejo, pieza por pieza</h2>
+  <div class="piezas">
+    <figure><img src="detalle-ojo.webp" alt="Ojo del robot con aro de latón y diafragma" width="1280" height="720" loading="lazy"><figcaption><b>El ojo es una cámara</b>Tiene cristal, párpados y un diafragma de nueve hojas que se abre y se cierra. Con eso expresa curiosidad o preocupación.</figcaption></figure>
+    <figure><img src="detalle-mano.webp" alt="Mano articulada del robot" width="1280" height="720" loading="lazy"><figcaption><b>Manos que sí agarran</b>Cada dedo tiene articulaciones, y los brazos llevan topes para que las piezas no se atraviesen.</figcaption></figure>
+    <figure><img src="detalle-pecho.webp" alt="Medidor de aguja en el pecho del robot" width="1280" height="720" loading="lazy"><figcaption><b>Un medidor en el pecho</b>La aguja, los tornillos y el óxido cuentan que lleva años trabajando.</figcaption></figure>
+  </div>
+</section>
+
+<section class="cobre hecho">
+  <div class="dos">
+    <h2>Todo se construye con código</h2>
+    <div>
+      <p>El robot, la planta y el invernadero se arman en Blender con programas de Python. Al cambiar una medida, la escena completa se vuelve a construir.</p>
+      <p>La planta tiene su propio esqueleto, y por eso puede caer y levantarse. La única textura externa es la del óxido.</p>
+      <p>Son 700 cuadros, a unos 36 segundos cada uno: casi siete horas de render.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="sigue"><p>Siguiente proyecto<a class="grande-enlace" href="../sol-rojo/">Sol Rojo →</a></p><p class="acciones"><a href="../">Todo el portafolio</a><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Robot-Jardinero">Archivos en GitHub</a></p></div>
+</footer>
+<script src="../proyecto.js"></script>
+</body>
+</html>

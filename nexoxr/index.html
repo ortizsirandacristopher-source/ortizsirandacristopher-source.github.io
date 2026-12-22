@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NexoXR, proyecto de Cristopher Ortiz</title>
+<meta name="description" content="SDK de Unity para crear realidad virtual con las manos y un celular.">
+<meta name="theme-color" content="#0c2038">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="NexoXR">
+<meta property="og:description" content="SDK de Unity para crear realidad virtual con las manos y un celular.">
+<meta property="og:url" content="https://ortizsirandacristopher-source.github.io/nexoxr/">
+<meta property="og:image" content="https://ortizsirandacristopher-source.github.io/img/mano-puntos.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b2a'/%3E%3Ctext x='16' y='22.500' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f5c78f'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../fuentes/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="../proyecto.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido">
+<section class="inicio" style="background:#0c2038;--ac:#8fd0ff">
+  <nav class="barra" aria-label="Portafolio"><a href="../#nexoxr">← Cristopher Ortiz</a><a href="../#contacto">Contacto</a></nav>
+  <div class="dos"><div><h1>NexoXR</h1><p>Tus manos son el control. El celular pone el resto.</p>
+  <dl class="datos"><dt>Qué es</dt><dd>SDK de Unity</dd><dt>Funciona con</dt><dd>Un celular y un visor de cartón</dd><dt>Autoría</dt><dd>Proyecto individual</dd></dl></div>
+  <div class="comparar"><img class="abajo" src="../img/mano-final.webp" alt="La mano virtual terminada" width="1000" height="1250" loading="lazy"><img class="arriba" src="../img/mano-puntos.webp" alt="La mano con sus 21 puntos de seguimiento" width="1000" height="1250" loading="lazy"><b class="izq">21 puntos</b><b class="der">Mano virtual</b><i></i><input type="range" min="0" max="100" value="46" step="0.5" aria-label="Deslizar entre los puntos de seguimiento y la mano virtual"></div></div>
+</section>
+
+<section class="cielo">
+  <h2>De la cámara a la mano virtual</h2>
+  <div class="pasos-n"><p><b>La cámara mira</b>El celular ve tu mano a través de la abertura del visor.</p><p><b>Ubica 21 puntos</b>Uno en la muñeca y cuatro en cada dedo.</p><p><b>La mano responde</b>Una mano virtual copia la posición y puede tocar lo que hay en la escena.</p></div>
+</section>
+
+<section style="background:#14375c;--ac:#ffd76b">
+  <h2>Lo que tus manos pueden hacer</h2>
+  <div class="gestos"><figure><img src="agarre.webp" alt="Mano virtual que sostiene una esfera naranja" width="800" height="1000" loading="lazy"><figcaption><b>Agarrar</b>Tomar, mover y soltar objetos con cada mano.</figcaption></figure><figure><img src="menu.webp" alt="Palma abierta con tres botones flotantes a un lado" width="800" height="1000" loading="lazy"><figcaption><b>Abrir un menú</b>Aparece junto a la palma y se toca con el índice.</figcaption></figure><figure><img src="ventana.webp" alt="Dedo índice que toca el botón de una ventana flotante" width="800" height="1000" loading="lazy"><figcaption><b>Tocar ventanas</b>Flotan en el espacio, con texto, botones y video.</figcaption></figure></div>
+  <div class="lista"><p><b>Guía visual</b>Señales por paso y nombres que aparecen al mirar un objeto.</p><p><b>Vista de espectador</b>Para que los demás vean lo que ve quien trae el visor.</p><p><b>Asistente</b>Configura el proyecto de Unity al importarlo.</p></div>
+</section>
+
+<section class="cielo">
+  <div class="dos" style="align-items:start"><div><h2>Diez días, 21 versiones</h2><p>La 2.8.0 pasó 1,814 pruebas automáticas en Unity. Su validación con manos reales en el teléfono sigue pendiente.</p></div>
+  <table style="margin:0"><tr><th>1.0.0</th><td>27 de noviembre de 2026<br>Primera versión como paquete independiente</td></tr><tr><th>2.0.0</th><td>1 de diciembre de 2026</td></tr><tr><th>2.8.0</th><td>6 de diciembre de 2026<br>Sistema de menús de mano</td></tr></table></div>
+</section>
+
+<section class="azul">
+  <h2>NexusLab ya lo usa</h2><p>El laboratorio virtual para bachillerato que ganó el primer lugar del concurso de prototipos, fase local, funciona con NexoXR.</p>
+  <a class="boton" href="../#vr">Ver NexusLab</a>
+  <p class="aviso">Se apoya en Unity, MediaPipe y Google Cardboard, que pertenecen a sus autores. Las imágenes de las manos son renders del modelo que usa NexoXR. © 2026 Cristopher Alexander Ortiz Siranda. Todos los derechos reservados.</p>
+</section>
+</main>
+
+<footer>
+  <div class="sigue"><p>Siguiente proyecto<a class="grande-enlace" href="../solsticio/">Solsticio VR →</a></p><p class="acciones"><a href="../">Todo el portafolio</a><a href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion">Presentación en GitHub</a></p></div>
+</footer>
+<script src="../proyecto.js"></script>
+</body>
+</html>
