@@ -72,7 +72,7 @@ fieldset{border:0;padding:0;margin:26px 0 0}legend{padding:0;margin-bottom:10px;
 .fogata .fondo,.rosa .fondo{height:clamp(300px,52vw,700px);bottom:auto;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
 .rosa .fondo{object-position:50% 38%}.fogata .fondo{object-position:50% 72%}
 .par{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}.par img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.cobre h2{max-width:19ch}.cobre .par img{aspect-ratio:1}.cobre .detalle{margin-top:clamp(28px,5vw,64px)}.cobre .detalle img{aspect-ratio:16/9}.par figure{position:relative}.par figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.62);padding:5px 11px;border-radius:4px;font-size:15px;font-weight:600}
+.segunda{margin-top:clamp(56px,8vw,120px)}.cobre h2{max-width:19ch}.cobre .par img{aspect-ratio:1}.cobre .detalle{margin-top:clamp(28px,5vw,64px)}.cobre .detalle img{aspect-ratio:16/9}.par figure{position:relative}.par figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.62);padding:5px 11px;border-radius:4px;font-size:15px;font-weight:600}
 .sol .dos>div>img{margin-top:30px}.sol .par{margin:0}.sol .par img{aspect-ratio:9/16}.sol .par img+img{margin-top:clamp(24px,5vw,64px)}
 video{width:100%;background:#000}.alto{aspect-ratio:9/16;max-width:380px;justify-self:center;object-fit:cover}.grande{max-width:460px}
 .azul>video{margin-top:36px;aspect-ratio:16/9}
