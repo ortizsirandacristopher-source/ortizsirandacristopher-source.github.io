@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NexusLab, proyecto de Cristopher Ortiz</title>
+<meta name="description" content="Laboratorio de realidad virtual para bachillerato. Se usa con las manos, un celular y un visor de cartón.">
+<meta name="theme-color" content="#1d2b2a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="NexusLab">
+<meta property="og:description" content="Un laboratorio que cabe en tu celular y se usa con las manos.">
+<meta property="og:url" content="https://ortizsirandacristopher-source.github.io/nexuslab/">
+<meta property="og:image" content="https://ortizsirandacristopher-source.github.io/nexuslab/panel-solar.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2b2a'/%3E%3Ctext x='16' y='22.500' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f5c78f'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../fuentes/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="../proyecto.css">
+</head>
+<body class="nexuslab">
+<a class="saltar" href="#practica">Ir al contenido</a>
+
+<header class="portada">
+  <div class="nombre">
+    <nav aria-label="NexusLab"><a href="../#vr">← Portafolio</a><a href="#practica">Práctica</a><a href="#reporte">Reporte</a><a href="#equipo">Equipo</a></nav>
+    <div>
+      <img class="icono" src="../img/nexuslab-icono.webp" alt="Icono de NexusLab" width="256" height="256">
+      <h1>NexusLab</h1>
+      <p>Un laboratorio de realidad virtual para bachillerato que cabe en tu celular y se usa con las manos.</p>
+    </div>
+    <p class="nota">Primer lugar en el XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local.</p>
+  </div>
+  <div class="paneles">
+    <a class="principal" href="#practica" style="background-image:url(panel-solar.webp)"><span><b>Panel solar</b>Separado por capas para ver qué hay dentro</span></a>
+    <div class="fila">
+      <a href="#video" style="background-image:url(casco.webp);background-position:47% 50%"><span>Protección</span></a>
+      <a href="#video" style="background-image:url(cable.webp);background-position:47% 50%"><span>Conexión</span></a>
+      <a href="#video" style="background-image:url(tierra.webp);background-position:36% 50%"><span>Tierra física</span></a>
+      <a href="#practica" style="background-image:url(foco.webp);background-position:29% 50%"><span>Prueba</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="azul" id="practica">
+  <div class="dos">
+    <div>
+      <h2>Conecta los cables, cierra el apagador y el foco enciende</h2>
+      <p>La cámara del celular reconoce tus manos, así que no hacen falta controles. Solo un visor de cartón, y funciona sin internet.</p>
+      <p>Si algo queda mal conectado, lo repites sin gastar material ni correr riesgos.</p>
+      <p>Desliza sobre la imagen para cerrar el circuito.</p>
+    </div>
+    <div class="comparar">
+      <img class="abajo" src="apagado.webp" alt="Circuito abierto: el foco está apagado" width="1000" height="1250">
+      <img class="arriba" src="encendido.webp" alt="Circuito cerrado: el foco está encendido" width="1000" height="1250">
+      <b class="izq">Encendido</b><b class="der">Apagado</b><i></i>
+      <input type="range" min="0" max="100" value="64" step="0.5" aria-label="Deslizar entre el foco encendido y apagado">
+    </div>
+  </div>
+</section>
+
+<section class="cobre" id="video">
+  <h2>Once pasos, desde ponerte el casco hasta probar el circuito</h2>
+  <video class="ancho" controls muted playsinline preload="none" poster="cable.webp" src="../video/nexuslab.mp4" aria-label="Práctica eléctrica en NexusLab: equipo de protección, cables y prueba del foco"></video>
+  <div class="tres">
+    <p><strong>Protección</strong>Casco, lentes y guantes antes de tocar cualquier cable.</p>
+    <p><strong>Conexión</strong>Una línea muestra entre qué puntos va cada cable, y un registro marca lo que ya hiciste.</p>
+    <p><strong>Prueba</strong>El tablero muestra el voltaje, la corriente y la potencia del circuito.</p>
+  </div>
+</section>
+
+<section class="cielo" id="reporte">
+  <div class="dos inversa">
+    <div>
+      <h2>Cada práctica termina con un reporte para el docente</h2>
+      <p>NexusLab evalúa cada intento por su cuenta y prepara un reporte con el resultado.</p>
+      <p>Este es de un alumno de prueba. Las prácticas siguen en validación con docentes.</p>
+      <a class="boton" href="../nexoxr/">Conocer NexoXR, el SDK que usa</a>
+    </div>
+    <img class="hoja" src="reporte.webp" alt="Reporte de práctica con calificación de 10 sobre 10" width="532" height="290" loading="lazy">
+  </div>
+</section>
+
+<section class="cafe" id="equipo">
+  <div class="dos">
+    <div>
+      <h2>De la idea al primer lugar en dos meses</h2>
+      <p>Empezamos el 27 de septiembre de 2026. El 23 de octubre ya había una versión para Android, y el 27 de noviembre ganamos la fase local en el CBTis 52.</p>
+      <dl class="gente"><dt>Cristopher Alexander Ortiz Siranda</dt><dd>Programación y desarrollo de la aplicación</dd><dt>Hugo Rafael Machuca Chavez</dt><dd>Diseño visual e investigación</dd><dt>Fernando Martínez Palomares</dt><dd>Estructura y redacción de la documentación</dd><dt>Jorge Sierra Villagómez</dt><dd>Registro diario de evidencia</dd></dl>
+    </div>
+    <div>
+      <img src="constancia-cristopher.webp" alt="Constancia de primer lugar de Cristopher Alexander Ortiz Siranda" width="900" height="692" loading="lazy">
+      <div class="par"><img src="constancia-fernando.webp" alt="Constancia de primer lugar de Fernando Martínez Palomares" width="900" height="692" loading="lazy"><img src="constancia-jorge.webp" alt="Constancia de primer lugar de Jorge Sierra Villagómez" width="900" height="692" loading="lazy"></div>
+      <p class="nota">La firma y el sello se ocultaron para evitar copias.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="sigue"><p>Siguiente proyecto<a class="grande-enlace" href="../nexoxr/">NexoXR →</a></p><p class="acciones"><a href="../">Todo el portafolio</a><a href="../#contacto">Contacto</a><a href="https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion">Presentación en GitHub</a></p></div>
+  <p class="nota">© 2026 Equipo NexusLab. Todos los derechos reservados. Esta página es solo una presentación y no autoriza la copia, el uso ni la distribución del proyecto.</p>
+</footer>
+<script src="../proyecto.js"></script>
+</body>
+</html>
